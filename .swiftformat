@@ -1,0 +1,14 @@
+# Swift language and platform conventions
+--swiftversion 6.0
+--indent 4
+--linebreaks lf
+--ifdef no-indent
+--patternlet inline
+--semicolons never
+--stripunusedargs unnamed-only
+--trailingcommas never
+--wrapcollections before-first
+--wrapparameters before-first
+
+# Generated artifacts and bundled third-party runtime
+--exclude .build,DerivedData,Runtime,RPGMakerLauncher.xcodeproj

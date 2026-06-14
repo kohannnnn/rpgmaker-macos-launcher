@@ -1,0 +1,953 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		002F86341F4AEE29DA2DF76E /* ThumbnailStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE4490253225F5E4DEAB797 /* ThumbnailStoreTests.swift */; };
+		00711B287A04085E4CD03CB0 /* AddGameToLibraryUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A85A4C7AA06EDEC78FBB22E /* AddGameToLibraryUseCase.swift */; };
+		02EE42D9BC823B724236DE7E /* GameInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2C830AA26DB0005997AE9D1 /* GameInfoView.swift */; };
+		0920D0FB08AEE6C51609AEFE /* RecentGamesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C923C2E390AB379B8EC3FD02 /* RecentGamesView.swift */; };
+		0D390BF581AE6C33E8874817 /* LaunchSettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB73955943DE320951DB20D1 /* LaunchSettingsViewModel.swift */; };
+		1503983E59443BE8BB4A87BF /* GameLibraryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A45029D430B1F5AA482678F4 /* GameLibraryRepository.swift */; };
+		1E224B52088C9149F208821B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32527A687C73DD47D6B19B8F /* ContentView.swift */; };
+		363FD1D921FA9FE59572979A /* RecentGamesAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FECA157EBFBDE71E3C672B8 /* RecentGamesAction.swift */; };
+		37001425667CD6E03968D368 /* LauncherError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ED90790C08846FEECDAC995 /* LauncherError.swift */; };
+		3874821FA28152A944A2014B /* LibraryState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29078547F542E5647B691004 /* LibraryState.swift */; };
+		39E51A4B882B57E47CE53050 /* FolderPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 565C988092219E7037FB07EC /* FolderPicker.swift */; };
+		3AC6BED6253FEF00FCA4D50A /* GameDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5AED927C29A2F310BAC487 /* GameDetailView.swift */; };
+		3C039B3997E0703193F92BA6 /* GameThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80F0D4ADCBC3782560975AA7 /* GameThumbnailView.swift */; };
+		3C54F0ED7806E7CE68B1AF18 /* LibraryGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AAE54982B05CF8B45CD611B /* LibraryGame.swift */; };
+		3D181DD8BE14F2AFFD3BA7D0 /* FileRevealer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D02E109F0383DA92F739952 /* FileRevealer.swift */; };
+		3EC9CE1B76A4B3F60E101BA6 /* NWJSRuntimeLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 806A6F2973295D2098BB6D9E /* NWJSRuntimeLocator.swift */; };
+		3FC64A61BB0E4BD67C194D2A /* NWJSLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91149B7A9477D9F8DAED9D07 /* NWJSLauncher.swift */; };
+		41A9E8FE2C016CDC52E11F6E /* nwjs in Resources */ = {isa = PBXBuildFile; fileRef = BC45FE3E3D3364818CF9CD56 /* nwjs */; };
+		42678D21F4E416C10043CCFE /* LauncherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A2ABE2E9D776ED74E528F73 /* LauncherView.swift */; };
+		44A8C6B2534A9CEDB2D36276 /* GamePickerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61D0F3A4B7F33DE405FA783D /* GamePickerViewModel.swift */; };
+		459C9917B99718DC3B13B5B9 /* ImportThumbnailUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88775A0370E9EA1B33DD1672 /* ImportThumbnailUseCase.swift */; };
+		4B48649054670AA1F22D9282 /* LibraryViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B46B27441EA380DE41A306 /* LibraryViewModelTests.swift */; };
+		4FF03A2A96F0C2EF45185F06 /* RecentGamesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 790056F5071DDBFA15F80D7D /* RecentGamesViewModel.swift */; };
+		51A47D0CD2ABA5192F5EFD9E /* RecentGamesState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6733AE435351E546D8DD44FB /* RecentGamesState.swift */; };
+		570B5895F38D96F129EA0038 /* LibrarySidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D46F29799586D8AA730FE43 /* LibrarySidebarView.swift */; };
+		59403D0F6CC60D09CDCC4333 /* PlayTimeFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED5E6B6269BF0B82171B8C0D /* PlayTimeFormatter.swift */; };
+		5AB1BEF75272F65052621910 /* GamePickerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114DC45F3274C9A2B9F756CD /* GamePickerState.swift */; };
+		5F62A25A29F3049F2F30A262 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B32C5717A3C2AA316D831EC /* PrimaryButton.swift */; };
+		610236D219CE6A569CC697EA /* LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C98D078B221BCBF04828DBF7 /* LibraryViewModel.swift */; };
+		63DDBA32B90FF7D92141311E /* LaunchSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBA19A0D234DF795A694B3DD /* LaunchSettings.swift */; };
+		641F6628082F8CCF735E83E6 /* GamePickerAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DD6EEECDF699861C511DF75 /* GamePickerAction.swift */; };
+		6710544E503BA81A49E1552F /* FileURLHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7EFDE18711F1A90B20B057 /* FileURLHelpers.swift */; };
+		6829D4B100153CAE284B33BA /* GameDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 386BD3B4ABB2E3C3A324C51E /* GameDetailViewModel.swift */; };
+		6FADA0D2EDF2D62318CABD05 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D857AD6E91B71B6801A918C /* EmptyStateView.swift */; };
+		76EA76C7676FD86AB9D84DF4 /* GameDetailState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E360D2A8F097E3F8855475 /* GameDetailState.swift */; };
+		78AB4C14A8D715D9961C7D36 /* NWJSPackageBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0991AEB787014D03ACBBD67 /* NWJSPackageBuilder.swift */; };
+		7D754960B2735003824D15DF /* LibraryAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2F9CECA43F4FAF61B04043F /* LibraryAction.swift */; };
+		7E10E9A5C5966F0A8C4BC67F /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A99F27FE2BC8F13DE7DAD412 /* Cocoa.framework */; };
+		7F5FCBBF7005AB73717AB806 /* LauncherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70396C6BA3CEC6F288240E6 /* LauncherViewModel.swift */; };
+		82ABDEA02C4B3AFF4B7F1462 /* UpdatePlayTimeUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CB4249ED1A8E69EB8218DB1 /* UpdatePlayTimeUseCase.swift */; };
+		83EF0DAE09EED5F5F0AC0112 /* LaunchSettingsState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75DDD2335EF97E42547F3686 /* LaunchSettingsState.swift */; };
+		84B0BF8AD53B44DBF902CF5D /* GameLibraryStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5197C203341FFACDE75D08A /* GameLibraryStoreTests.swift */; };
+		8B99445FC12F05EC00D23B8E /* ThumbnailStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60A7D19B366AEADF5C891BC0 /* ThumbnailStore.swift */; };
+		948A66A684652CBF3F7A05F7 /* ApplicationPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63A3DA6FA3C3834FE3E2C6F1 /* ApplicationPicker.swift */; };
+		985B19856C00BD1A8998880B /* RPGMakerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C24564FDF26D8A1B46F79E1 /* RPGMakerEngine.swift */; };
+		9A10060F2A58D9BBDADB4711 /* ThumbnailRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3774886598730F69A824F092 /* ThumbnailRepository.swift */; };
+		9DC2DA44529A60741281CB36 /* GameDetectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C1A18465D2597CDDE2E990 /* GameDetectorTests.swift */; };
+		9F313670DF1CDCA3DE230CD7 /* ErrorBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 186BFA7A5D6F5326528A3077 /* ErrorBannerView.swift */; };
+		A0B39FFF31FD3FF48C1FD3D5 /* GameInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD57BC45850F125CE368BC9 /* GameInfo.swift */; };
+		A13EF4F8456759144718C318 /* RecentGamesUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 760B038C121774943D2E38B7 /* RecentGamesUseCases.swift */; };
+		A2A31EC6D81743BBAA54312D /* LibraryFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3234D5DCE44AFA4826DF282 /* LibraryFilter.swift */; };
+		A389E336BA77966E83941DC7 /* LaunchSettingsAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = B98DBF26E3D8AF472D8E6118 /* LaunchSettingsAction.swift */; };
+		A50F55BA9EF6E2324C56E9DD /* GameLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47F9AAEC22D6C90D1EE4F8C3 /* GameLibraryStore.swift */; };
+		A909EA25A5FE50EFEC4F1549 /* LauncherAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C6268B419C4B0A21BF82BC /* LauncherAction.swift */; };
+		B076DE46C8B115BD4EEC7D35 /* ThumbnailPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12074AD67DF7D9DA80596257 /* ThumbnailPicker.swift */; };
+		B1A2FD71E7E979AC06E7F5C3 /* AppPaths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C29E0791BF563E18D8F00EF /* AppPaths.swift */; };
+		B7A92197FF61C18DD09284F9 /* LaunchSettingsUseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2787B2D3A28F5FF211188223 /* LaunchSettingsUseCases.swift */; };
+		B9FCFCE7DD3C4FA4D6FE770B /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2BFA0F28AB38DEEFFF65E13 /* LibraryView.swift */; };
+		BAB7D88215B02A102FF319A0 /* RecentGameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183D093D293FE0E62FA70BB7 /* RecentGameStore.swift */; };
+		C5BE3EAC2AFA6582D21D9827 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A99F27FE2BC8F13DE7DAD412 /* Cocoa.framework */; };
+		C80E79025EEF55A44609AFB6 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200BC0E52615501CA66F3DA3 /* AppEnvironment.swift */; };
+		CB7BCD151986756089647B32 /* RemoveGameFromLibraryUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6127EE74083096BE82AFBA3F /* RemoveGameFromLibraryUseCase.swift */; };
+		CCA06A3F58AFEE9B4AC80D07 /* LauncherState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ADC4F601E78C08B09DA9635 /* LauncherState.swift */; };
+		CFD3B21AFC3DEDB95B89CA86 /* LibraryGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55A53B464735FA715DD5BD5E /* LibraryGridView.swift */; };
+		CFF8F214E8463A6FBE0FEBC9 /* RPGMakerLauncherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 354F6A642D83420467020D34 /* RPGMakerLauncherApp.swift */; };
+		D390323D724E2FB7C3C8FAE0 /* UpdateGameMetadataUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70C6D780CACC5E55818D857E /* UpdateGameMetadataUseCase.swift */; };
+		DBF286FF8BCD4F8F496465EB /* LaunchGameUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C67F21C4AA90A6171D0578C /* LaunchGameUseCase.swift */; };
+		E3D609A890A26D63E6917F5E /* GameDetailAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 301A542A161FC0E03DC1E23D /* GameDetailAction.swift */; };
+		E59CE3328AA6CA7066F501F3 /* GamePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB95B1A53433FB6B610F0CFB /* GamePickerView.swift */; };
+		E73A4AC4E0B62EB508316A53 /* DetectGameUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7FDED5159067C0630CE323 /* DetectGameUseCase.swift */; };
+		EC15066EAA411D2F32BE18AB /* LoadLibraryGamesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EFB3D5EE1193DDB421597B5 /* LoadLibraryGamesUseCase.swift */; };
+		F1CB9D8F1E43BF1C5B1339D9 /* RecentGameRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6457C1AC175709CF42A9544B /* RecentGameRepository.swift */; };
+		F9B97C41F1E8CF7BCD2854B6 /* RecentGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BE0E4C0A553D93BB20083F5 /* RecentGame.swift */; };
+		FA2DF38F7BCB75E81EA2F0F7 /* LaunchSettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F709B50FD37150EA2073A99 /* LaunchSettingsRepository.swift */; };
+		FA702247A6511431B6B540C7 /* GameDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1FCED71A20FAFFDEAAC3223 /* GameDetector.swift */; };
+		FB01DBD17F4BB3AF63890F0F /* LaunchSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C741B28F61119E0DDB046FA /* LaunchSettingsView.swift */; };
+		FCF5873845D5513263A6F6CC /* LaunchSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A796990725224FC12118C8 /* LaunchSettingsStore.swift */; };
+		FEEB907D5214F9F9BFBC98B2 /* NWJSLauncherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61B985E22E76CBB770D371CF /* NWJSLauncherTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3762670B29AA54A9D798B683 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9BE65642221BAE43AEAB7733 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 16697D3C026BAA33D89C08BA;
+			remoteInfo = RPGMakerLauncher;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0ADC4F601E78C08B09DA9635 /* LauncherState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LauncherState.swift; sourceTree = "<group>"; };
+		0BE4490253225F5E4DEAB797 /* ThumbnailStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ThumbnailStoreTests.swift; sourceTree = "<group>"; };
+		0CB4249ED1A8E69EB8218DB1 /* UpdatePlayTimeUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpdatePlayTimeUseCase.swift; sourceTree = "<group>"; };
+		0DD6EEECDF699861C511DF75 /* GamePickerAction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GamePickerAction.swift; sourceTree = "<group>"; };
+		114DC45F3274C9A2B9F756CD /* GamePickerState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GamePickerState.swift; sourceTree = "<group>"; };
+		12074AD67DF7D9DA80596257 /* ThumbnailPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ThumbnailPicker.swift; sourceTree = "<group>"; };
+		183D093D293FE0E62FA70BB7 /* RecentGameStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGameStore.swift; sourceTree = "<group>"; };
+		186BFA7A5D6F5326528A3077 /* ErrorBannerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ErrorBannerView.swift; sourceTree = "<group>"; };
+		1AAE54982B05CF8B45CD611B /* LibraryGame.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryGame.swift; sourceTree = "<group>"; };
+		200BC0E52615501CA66F3DA3 /* AppEnvironment.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		20E360D2A8F097E3F8855475 /* GameDetailState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameDetailState.swift; sourceTree = "<group>"; };
+		2787B2D3A28F5FF211188223 /* LaunchSettingsUseCases.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsUseCases.swift; sourceTree = "<group>"; };
+		29078547F542E5647B691004 /* LibraryState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryState.swift; sourceTree = "<group>"; };
+		2A85A4C7AA06EDEC78FBB22E /* AddGameToLibraryUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AddGameToLibraryUseCase.swift; sourceTree = "<group>"; };
+		301A542A161FC0E03DC1E23D /* GameDetailAction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameDetailAction.swift; sourceTree = "<group>"; };
+		32527A687C73DD47D6B19B8F /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		354F6A642D83420467020D34 /* RPGMakerLauncherApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RPGMakerLauncherApp.swift; sourceTree = "<group>"; };
+		3774886598730F69A824F092 /* ThumbnailRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ThumbnailRepository.swift; sourceTree = "<group>"; };
+		386BD3B4ABB2E3C3A324C51E /* GameDetailViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameDetailViewModel.swift; sourceTree = "<group>"; };
+		3A91AEF0D2EB9A501EC13073 /* RPGMakerLauncher.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RPGMakerLauncher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D42FA6D846698BEE3CDBDAC /* RPGMakerLauncherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RPGMakerLauncherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		47F9AAEC22D6C90D1EE4F8C3 /* GameLibraryStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameLibraryStore.swift; sourceTree = "<group>"; };
+		4ED90790C08846FEECDAC995 /* LauncherError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LauncherError.swift; sourceTree = "<group>"; };
+		4FECA157EBFBDE71E3C672B8 /* RecentGamesAction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGamesAction.swift; sourceTree = "<group>"; };
+		55A53B464735FA715DD5BD5E /* LibraryGridView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryGridView.swift; sourceTree = "<group>"; };
+		565C988092219E7037FB07EC /* FolderPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FolderPicker.swift; sourceTree = "<group>"; };
+		5C741B28F61119E0DDB046FA /* LaunchSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsView.swift; sourceTree = "<group>"; };
+		60A7D19B366AEADF5C891BC0 /* ThumbnailStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ThumbnailStore.swift; sourceTree = "<group>"; };
+		6127EE74083096BE82AFBA3F /* RemoveGameFromLibraryUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RemoveGameFromLibraryUseCase.swift; sourceTree = "<group>"; };
+		61B985E22E76CBB770D371CF /* NWJSLauncherTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NWJSLauncherTests.swift; sourceTree = "<group>"; };
+		61D0F3A4B7F33DE405FA783D /* GamePickerViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GamePickerViewModel.swift; sourceTree = "<group>"; };
+		63A3DA6FA3C3834FE3E2C6F1 /* ApplicationPicker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ApplicationPicker.swift; sourceTree = "<group>"; };
+		6457C1AC175709CF42A9544B /* RecentGameRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGameRepository.swift; sourceTree = "<group>"; };
+		6733AE435351E546D8DD44FB /* RecentGamesState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGamesState.swift; sourceTree = "<group>"; };
+		6C24564FDF26D8A1B46F79E1 /* RPGMakerEngine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RPGMakerEngine.swift; sourceTree = "<group>"; };
+		6C67F21C4AA90A6171D0578C /* LaunchGameUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchGameUseCase.swift; sourceTree = "<group>"; };
+		6D02E109F0383DA92F739952 /* FileRevealer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FileRevealer.swift; sourceTree = "<group>"; };
+		6D46F29799586D8AA730FE43 /* LibrarySidebarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibrarySidebarView.swift; sourceTree = "<group>"; };
+		6D857AD6E91B71B6801A918C /* EmptyStateView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		70C6D780CACC5E55818D857E /* UpdateGameMetadataUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UpdateGameMetadataUseCase.swift; sourceTree = "<group>"; };
+		75DDD2335EF97E42547F3686 /* LaunchSettingsState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsState.swift; sourceTree = "<group>"; };
+		760B038C121774943D2E38B7 /* RecentGamesUseCases.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGamesUseCases.swift; sourceTree = "<group>"; };
+		77C6268B419C4B0A21BF82BC /* LauncherAction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LauncherAction.swift; sourceTree = "<group>"; };
+		790056F5071DDBFA15F80D7D /* RecentGamesViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGamesViewModel.swift; sourceTree = "<group>"; };
+		7F709B50FD37150EA2073A99 /* LaunchSettingsRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsRepository.swift; sourceTree = "<group>"; };
+		806A6F2973295D2098BB6D9E /* NWJSRuntimeLocator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NWJSRuntimeLocator.swift; sourceTree = "<group>"; };
+		80F0D4ADCBC3782560975AA7 /* GameThumbnailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameThumbnailView.swift; sourceTree = "<group>"; };
+		83A796990725224FC12118C8 /* LaunchSettingsStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsStore.swift; sourceTree = "<group>"; };
+		87C1A18465D2597CDDE2E990 /* GameDetectorTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameDetectorTests.swift; sourceTree = "<group>"; };
+		88775A0370E9EA1B33DD1672 /* ImportThumbnailUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ImportThumbnailUseCase.swift; sourceTree = "<group>"; };
+		8BD57BC45850F125CE368BC9 /* GameInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameInfo.swift; sourceTree = "<group>"; };
+		8C29E0791BF563E18D8F00EF /* AppPaths.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppPaths.swift; sourceTree = "<group>"; };
+		8EFB3D5EE1193DDB421597B5 /* LoadLibraryGamesUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LoadLibraryGamesUseCase.swift; sourceTree = "<group>"; };
+		91149B7A9477D9F8DAED9D07 /* NWJSLauncher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NWJSLauncher.swift; sourceTree = "<group>"; };
+		95B46B27441EA380DE41A306 /* LibraryViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryViewModelTests.swift; sourceTree = "<group>"; };
+		9A2ABE2E9D776ED74E528F73 /* LauncherView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LauncherView.swift; sourceTree = "<group>"; };
+		9B32C5717A3C2AA316D831EC /* PrimaryButton.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		9BE0E4C0A553D93BB20083F5 /* RecentGame.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGame.swift; sourceTree = "<group>"; };
+		9E5AED927C29A2F310BAC487 /* GameDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameDetailView.swift; sourceTree = "<group>"; };
+		A2BFA0F28AB38DEEFFF65E13 /* LibraryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		A2F9CECA43F4FAF61B04043F /* LibraryAction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryAction.swift; sourceTree = "<group>"; };
+		A45029D430B1F5AA482678F4 /* GameLibraryRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameLibraryRepository.swift; sourceTree = "<group>"; };
+		A99F27FE2BC8F13DE7DAD412 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		AB73955943DE320951DB20D1 /* LaunchSettingsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsViewModel.swift; sourceTree = "<group>"; };
+		B98DBF26E3D8AF472D8E6118 /* LaunchSettingsAction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettingsAction.swift; sourceTree = "<group>"; };
+		BB7FDED5159067C0630CE323 /* DetectGameUseCase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DetectGameUseCase.swift; sourceTree = "<group>"; };
+		BB95B1A53433FB6B610F0CFB /* GamePickerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GamePickerView.swift; sourceTree = "<group>"; };
+		BBA19A0D234DF795A694B3DD /* LaunchSettings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LaunchSettings.swift; sourceTree = "<group>"; };
+		BC45FE3E3D3364818CF9CD56 /* nwjs */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = nwjs; sourceTree = "<group>"; };
+		C5197C203341FFACDE75D08A /* GameLibraryStoreTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameLibraryStoreTests.swift; sourceTree = "<group>"; };
+		C70396C6BA3CEC6F288240E6 /* LauncherViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LauncherViewModel.swift; sourceTree = "<group>"; };
+		C923C2E390AB379B8EC3FD02 /* RecentGamesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RecentGamesView.swift; sourceTree = "<group>"; };
+		C98D078B221BCBF04828DBF7 /* LibraryViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryViewModel.swift; sourceTree = "<group>"; };
+		D0991AEB787014D03ACBBD67 /* NWJSPackageBuilder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NWJSPackageBuilder.swift; sourceTree = "<group>"; };
+		D2C830AA26DB0005997AE9D1 /* GameInfoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameInfoView.swift; sourceTree = "<group>"; };
+		D3234D5DCE44AFA4826DF282 /* LibraryFilter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LibraryFilter.swift; sourceTree = "<group>"; };
+		ED5E6B6269BF0B82171B8C0D /* PlayTimeFormatter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlayTimeFormatter.swift; sourceTree = "<group>"; };
+		F1FCED71A20FAFFDEAAC3223 /* GameDetector.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameDetector.swift; sourceTree = "<group>"; };
+		FA7EFDE18711F1A90B20B057 /* FileURLHelpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FileURLHelpers.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B8AA57999A8CB01CB7E90AE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5BE3EAC2AFA6582D21D9827 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD888BAEFA7314F262A8AB24 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E10E9A5C5966F0A8C4BC67F /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06F6B6224BC40B47FBF3D514 /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				A99F27FE2BC8F13DE7DAD412 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		08495FE55FD9955AE48F4C40 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				5285C9EA210FFA80E0098906 /* GameDetail */,
+				34A3FC8B9BEE333143A87452 /* GamePicker */,
+				9A2509534A7FAAA43442AF2A /* LaunchSettings */,
+				30B4AE7299BDAE876F3E6149 /* Launcher */,
+				6441D7FB482D97C0CCC8B504 /* Library */,
+				8B67F82E108282F13273DEB6 /* RecentGames */,
+			);
+			name = Features;
+			path = Features;
+			sourceTree = "<group>";
+		};
+		0DB4AA2EAA8E1CF2B5CF62C1 /* Runtime */ = {
+			isa = PBXGroup;
+			children = (
+				BC45FE3E3D3364818CF9CD56 /* nwjs */,
+			);
+			name = Runtime;
+			path = Runtime;
+			sourceTree = "<group>";
+		};
+		2064C1483F8FD94BE3107DC0 /* Platform */ = {
+			isa = PBXGroup;
+			children = (
+				EFB5E788A2AC3152C4852031 /* FileSystem */,
+				DBD2D5357DDE00D4BC4E5B6E /* NWJS */,
+			);
+			name = Platform;
+			path = Platform;
+			sourceTree = "<group>";
+		};
+		22A87BCEFD273806F0B912C8 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				45056D2CDDFD70E21326A4A3 /* Errors */,
+				BC8C3DD6480BD2D99FD1A3BD /* Models */,
+				91C264E034AF067A1DDE371B /* Utilities */,
+			);
+			name = Core;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		30A1A6206B955EFE34EC4EA3 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				A45029D430B1F5AA482678F4 /* GameLibraryRepository.swift */,
+				7F709B50FD37150EA2073A99 /* LaunchSettingsRepository.swift */,
+				6457C1AC175709CF42A9544B /* RecentGameRepository.swift */,
+				3774886598730F69A824F092 /* ThumbnailRepository.swift */,
+			);
+			name = Repositories;
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		30B4AE7299BDAE876F3E6149 /* Launcher */ = {
+			isa = PBXGroup;
+			children = (
+				77C6268B419C4B0A21BF82BC /* LauncherAction.swift */,
+				0ADC4F601E78C08B09DA9635 /* LauncherState.swift */,
+				9A2ABE2E9D776ED74E528F73 /* LauncherView.swift */,
+				C70396C6BA3CEC6F288240E6 /* LauncherViewModel.swift */,
+			);
+			name = Launcher;
+			path = Launcher;
+			sourceTree = "<group>";
+		};
+		34A3FC8B9BEE333143A87452 /* GamePicker */ = {
+			isa = PBXGroup;
+			children = (
+				0DD6EEECDF699861C511DF75 /* GamePickerAction.swift */,
+				114DC45F3274C9A2B9F756CD /* GamePickerState.swift */,
+				BB95B1A53433FB6B610F0CFB /* GamePickerView.swift */,
+				61D0F3A4B7F33DE405FA783D /* GamePickerViewModel.swift */,
+			);
+			name = GamePicker;
+			path = GamePicker;
+			sourceTree = "<group>";
+		};
+		45056D2CDDFD70E21326A4A3 /* Errors */ = {
+			isa = PBXGroup;
+			children = (
+				4ED90790C08846FEECDAC995 /* LauncherError.swift */,
+			);
+			name = Errors;
+			path = Errors;
+			sourceTree = "<group>";
+		};
+		485DB9FE08B1C161E51D5117 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				2A85A4C7AA06EDEC78FBB22E /* AddGameToLibraryUseCase.swift */,
+				BB7FDED5159067C0630CE323 /* DetectGameUseCase.swift */,
+				88775A0370E9EA1B33DD1672 /* ImportThumbnailUseCase.swift */,
+				6C67F21C4AA90A6171D0578C /* LaunchGameUseCase.swift */,
+				2787B2D3A28F5FF211188223 /* LaunchSettingsUseCases.swift */,
+				8EFB3D5EE1193DDB421597B5 /* LoadLibraryGamesUseCase.swift */,
+				760B038C121774943D2E38B7 /* RecentGamesUseCases.swift */,
+				6127EE74083096BE82AFBA3F /* RemoveGameFromLibraryUseCase.swift */,
+				70C6D780CACC5E55818D857E /* UpdateGameMetadataUseCase.swift */,
+				0CB4249ED1A8E69EB8218DB1 /* UpdatePlayTimeUseCase.swift */,
+			);
+			name = UseCases;
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		5285C9EA210FFA80E0098906 /* GameDetail */ = {
+			isa = PBXGroup;
+			children = (
+				301A542A161FC0E03DC1E23D /* GameDetailAction.swift */,
+				20E360D2A8F097E3F8855475 /* GameDetailState.swift */,
+				9E5AED927C29A2F310BAC487 /* GameDetailView.swift */,
+				386BD3B4ABB2E3C3A324C51E /* GameDetailViewModel.swift */,
+				D2C830AA26DB0005997AE9D1 /* GameInfoView.swift */,
+				80F0D4ADCBC3782560975AA7 /* GameThumbnailView.swift */,
+			);
+			name = GameDetail;
+			path = GameDetail;
+			sourceTree = "<group>";
+		};
+		5511C641E92670153AB1024F /* SharedUI */ = {
+			isa = PBXGroup;
+			children = (
+				731E3979473CE8AECB3F63E7 /* Components */,
+			);
+			name = SharedUI;
+			path = SharedUI;
+			sourceTree = "<group>";
+		};
+		5B7245808C89DF8CA2BBE6CA = {
+			isa = PBXGroup;
+			children = (
+				8B1582BF5252F2A970366303 /* Products */,
+				C7CF08E83BDC5CC5C23962FF /* Frameworks */,
+				F0527B0AD5253FF6B2EC5988 /* RPGMakerLauncher */,
+				B64E44A911ABEEB839622511 /* RPGMakerLauncherTests */,
+				0DB4AA2EAA8E1CF2B5CF62C1 /* Runtime */,
+			);
+			sourceTree = "<group>";
+		};
+		5DD5B634B21FA5FB10F238A1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				200BC0E52615501CA66F3DA3 /* AppEnvironment.swift */,
+				32527A687C73DD47D6B19B8F /* ContentView.swift */,
+				354F6A642D83420467020D34 /* RPGMakerLauncherApp.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		6441D7FB482D97C0CCC8B504 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				A2F9CECA43F4FAF61B04043F /* LibraryAction.swift */,
+				D3234D5DCE44AFA4826DF282 /* LibraryFilter.swift */,
+				55A53B464735FA715DD5BD5E /* LibraryGridView.swift */,
+				6D46F29799586D8AA730FE43 /* LibrarySidebarView.swift */,
+				29078547F542E5647B691004 /* LibraryState.swift */,
+				A2BFA0F28AB38DEEFFF65E13 /* LibraryView.swift */,
+				C98D078B221BCBF04828DBF7 /* LibraryViewModel.swift */,
+			);
+			name = Library;
+			path = Library;
+			sourceTree = "<group>";
+		};
+		731E3979473CE8AECB3F63E7 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6D857AD6E91B71B6801A918C /* EmptyStateView.swift */,
+				186BFA7A5D6F5326528A3077 /* ErrorBannerView.swift */,
+				9B32C5717A3C2AA316D831EC /* PrimaryButton.swift */,
+			);
+			name = Components;
+			path = Components;
+			sourceTree = "<group>";
+		};
+		758F13CC903B76962F6EAFD1 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				30A1A6206B955EFE34EC4EA3 /* Repositories */,
+				B43B018261BD621F6DFC3D07 /* Storage */,
+			);
+			name = Data;
+			path = Data;
+			sourceTree = "<group>";
+		};
+		8B1582BF5252F2A970366303 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A91AEF0D2EB9A501EC13073 /* RPGMakerLauncher.app */,
+				3D42FA6D846698BEE3CDBDAC /* RPGMakerLauncherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8B67F82E108282F13273DEB6 /* RecentGames */ = {
+			isa = PBXGroup;
+			children = (
+				4FECA157EBFBDE71E3C672B8 /* RecentGamesAction.swift */,
+				6733AE435351E546D8DD44FB /* RecentGamesState.swift */,
+				C923C2E390AB379B8EC3FD02 /* RecentGamesView.swift */,
+				790056F5071DDBFA15F80D7D /* RecentGamesViewModel.swift */,
+			);
+			name = RecentGames;
+			path = RecentGames;
+			sourceTree = "<group>";
+		};
+		91C264E034AF067A1DDE371B /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				8C29E0791BF563E18D8F00EF /* AppPaths.swift */,
+				FA7EFDE18711F1A90B20B057 /* FileURLHelpers.swift */,
+				ED5E6B6269BF0B82171B8C0D /* PlayTimeFormatter.swift */,
+			);
+			name = Utilities;
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		9A2509534A7FAAA43442AF2A /* LaunchSettings */ = {
+			isa = PBXGroup;
+			children = (
+				B98DBF26E3D8AF472D8E6118 /* LaunchSettingsAction.swift */,
+				75DDD2335EF97E42547F3686 /* LaunchSettingsState.swift */,
+				5C741B28F61119E0DDB046FA /* LaunchSettingsView.swift */,
+				AB73955943DE320951DB20D1 /* LaunchSettingsViewModel.swift */,
+			);
+			name = LaunchSettings;
+			path = LaunchSettings;
+			sourceTree = "<group>";
+		};
+		B43B018261BD621F6DFC3D07 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				47F9AAEC22D6C90D1EE4F8C3 /* GameLibraryStore.swift */,
+				83A796990725224FC12118C8 /* LaunchSettingsStore.swift */,
+				183D093D293FE0E62FA70BB7 /* RecentGameStore.swift */,
+				60A7D19B366AEADF5C891BC0 /* ThumbnailStore.swift */,
+			);
+			name = Storage;
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		B5940AC2DB5DECDB9BB21454 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F1FCED71A20FAFFDEAAC3223 /* GameDetector.swift */,
+			);
+			name = Services;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B64E44A911ABEEB839622511 /* RPGMakerLauncherTests */ = {
+			isa = PBXGroup;
+			children = (
+				87C1A18465D2597CDDE2E990 /* GameDetectorTests.swift */,
+				C5197C203341FFACDE75D08A /* GameLibraryStoreTests.swift */,
+				95B46B27441EA380DE41A306 /* LibraryViewModelTests.swift */,
+				61B985E22E76CBB770D371CF /* NWJSLauncherTests.swift */,
+				0BE4490253225F5E4DEAB797 /* ThumbnailStoreTests.swift */,
+			);
+			name = RPGMakerLauncherTests;
+			path = RPGMakerLauncherTests;
+			sourceTree = "<group>";
+		};
+		BC8C3DD6480BD2D99FD1A3BD /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8BD57BC45850F125CE368BC9 /* GameInfo.swift */,
+				BBA19A0D234DF795A694B3DD /* LaunchSettings.swift */,
+				1AAE54982B05CF8B45CD611B /* LibraryGame.swift */,
+				6C24564FDF26D8A1B46F79E1 /* RPGMakerEngine.swift */,
+				9BE0E4C0A553D93BB20083F5 /* RecentGame.swift */,
+			);
+			name = Models;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C7CF08E83BDC5CC5C23962FF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				06F6B6224BC40B47FBF3D514 /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DBD2D5357DDE00D4BC4E5B6E /* NWJS */ = {
+			isa = PBXGroup;
+			children = (
+				91149B7A9477D9F8DAED9D07 /* NWJSLauncher.swift */,
+				D0991AEB787014D03ACBBD67 /* NWJSPackageBuilder.swift */,
+				806A6F2973295D2098BB6D9E /* NWJSRuntimeLocator.swift */,
+			);
+			name = NWJS;
+			path = NWJS;
+			sourceTree = "<group>";
+		};
+		E09BE14821FECE1E820BC7EE /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				B5940AC2DB5DECDB9BB21454 /* Services */,
+				485DB9FE08B1C161E51D5117 /* UseCases */,
+			);
+			name = Domain;
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		EFB5E788A2AC3152C4852031 /* FileSystem */ = {
+			isa = PBXGroup;
+			children = (
+				63A3DA6FA3C3834FE3E2C6F1 /* ApplicationPicker.swift */,
+				6D02E109F0383DA92F739952 /* FileRevealer.swift */,
+				565C988092219E7037FB07EC /* FolderPicker.swift */,
+				12074AD67DF7D9DA80596257 /* ThumbnailPicker.swift */,
+			);
+			name = FileSystem;
+			path = FileSystem;
+			sourceTree = "<group>";
+		};
+		F0527B0AD5253FF6B2EC5988 /* RPGMakerLauncher */ = {
+			isa = PBXGroup;
+			children = (
+				5DD5B634B21FA5FB10F238A1 /* App */,
+				22A87BCEFD273806F0B912C8 /* Core */,
+				758F13CC903B76962F6EAFD1 /* Data */,
+				E09BE14821FECE1E820BC7EE /* Domain */,
+				08495FE55FD9955AE48F4C40 /* Features */,
+				2064C1483F8FD94BE3107DC0 /* Platform */,
+				5511C641E92670153AB1024F /* SharedUI */,
+			);
+			name = RPGMakerLauncher;
+			path = RPGMakerLauncher;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16697D3C026BAA33D89C08BA /* RPGMakerLauncher */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FAAED64313A27E74A86852C /* Build configuration list for PBXNativeTarget "RPGMakerLauncher" */;
+			buildPhases = (
+				2D39822317B58CB22159D166 /* Sources */,
+				2B8AA57999A8CB01CB7E90AE /* Frameworks */,
+				609375F7677B8D86D55DB1F4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RPGMakerLauncher;
+			productName = RPGMakerLauncher;
+			productReference = 3A91AEF0D2EB9A501EC13073 /* RPGMakerLauncher.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C01B8DB7C4BD18BA49FD0A1E /* RPGMakerLauncherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D12E8F37651E673CF52EC684 /* Build configuration list for PBXNativeTarget "RPGMakerLauncherTests" */;
+			buildPhases = (
+				67CD8A21D84503775F136A59 /* Sources */,
+				DD888BAEFA7314F262A8AB24 /* Frameworks */,
+				10B234D4C43CDB767283FAF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D69F40382545257A6C1BB6CD /* PBXTargetDependency */,
+			);
+			name = RPGMakerLauncherTests;
+			productName = RPGMakerLauncherTests;
+			productReference = 3D42FA6D846698BEE3CDBDAC /* RPGMakerLauncherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9BE65642221BAE43AEAB7733 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+			};
+			buildConfigurationList = 16C6E4BFD931FFB3133848E5 /* Build configuration list for PBXProject "RPGMakerLauncher" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5B7245808C89DF8CA2BBE6CA;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8B1582BF5252F2A970366303 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16697D3C026BAA33D89C08BA /* RPGMakerLauncher */,
+				C01B8DB7C4BD18BA49FD0A1E /* RPGMakerLauncherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10B234D4C43CDB767283FAF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		609375F7677B8D86D55DB1F4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41A9E8FE2C016CDC52E11F6E /* nwjs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2D39822317B58CB22159D166 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C80E79025EEF55A44609AFB6 /* AppEnvironment.swift in Sources */,
+				1E224B52088C9149F208821B /* ContentView.swift in Sources */,
+				CFF8F214E8463A6FBE0FEBC9 /* RPGMakerLauncherApp.swift in Sources */,
+				37001425667CD6E03968D368 /* LauncherError.swift in Sources */,
+				A0B39FFF31FD3FF48C1FD3D5 /* GameInfo.swift in Sources */,
+				63DDBA32B90FF7D92141311E /* LaunchSettings.swift in Sources */,
+				3C54F0ED7806E7CE68B1AF18 /* LibraryGame.swift in Sources */,
+				985B19856C00BD1A8998880B /* RPGMakerEngine.swift in Sources */,
+				F9B97C41F1E8CF7BCD2854B6 /* RecentGame.swift in Sources */,
+				B1A2FD71E7E979AC06E7F5C3 /* AppPaths.swift in Sources */,
+				6710544E503BA81A49E1552F /* FileURLHelpers.swift in Sources */,
+				59403D0F6CC60D09CDCC4333 /* PlayTimeFormatter.swift in Sources */,
+				1503983E59443BE8BB4A87BF /* GameLibraryRepository.swift in Sources */,
+				FA2DF38F7BCB75E81EA2F0F7 /* LaunchSettingsRepository.swift in Sources */,
+				F1CB9D8F1E43BF1C5B1339D9 /* RecentGameRepository.swift in Sources */,
+				9A10060F2A58D9BBDADB4711 /* ThumbnailRepository.swift in Sources */,
+				A50F55BA9EF6E2324C56E9DD /* GameLibraryStore.swift in Sources */,
+				FCF5873845D5513263A6F6CC /* LaunchSettingsStore.swift in Sources */,
+				BAB7D88215B02A102FF319A0 /* RecentGameStore.swift in Sources */,
+				8B99445FC12F05EC00D23B8E /* ThumbnailStore.swift in Sources */,
+				FA702247A6511431B6B540C7 /* GameDetector.swift in Sources */,
+				00711B287A04085E4CD03CB0 /* AddGameToLibraryUseCase.swift in Sources */,
+				E73A4AC4E0B62EB508316A53 /* DetectGameUseCase.swift in Sources */,
+				459C9917B99718DC3B13B5B9 /* ImportThumbnailUseCase.swift in Sources */,
+				DBF286FF8BCD4F8F496465EB /* LaunchGameUseCase.swift in Sources */,
+				B7A92197FF61C18DD09284F9 /* LaunchSettingsUseCases.swift in Sources */,
+				EC15066EAA411D2F32BE18AB /* LoadLibraryGamesUseCase.swift in Sources */,
+				A13EF4F8456759144718C318 /* RecentGamesUseCases.swift in Sources */,
+				CB7BCD151986756089647B32 /* RemoveGameFromLibraryUseCase.swift in Sources */,
+				D390323D724E2FB7C3C8FAE0 /* UpdateGameMetadataUseCase.swift in Sources */,
+				82ABDEA02C4B3AFF4B7F1462 /* UpdatePlayTimeUseCase.swift in Sources */,
+				E3D609A890A26D63E6917F5E /* GameDetailAction.swift in Sources */,
+				76EA76C7676FD86AB9D84DF4 /* GameDetailState.swift in Sources */,
+				3AC6BED6253FEF00FCA4D50A /* GameDetailView.swift in Sources */,
+				6829D4B100153CAE284B33BA /* GameDetailViewModel.swift in Sources */,
+				02EE42D9BC823B724236DE7E /* GameInfoView.swift in Sources */,
+				3C039B3997E0703193F92BA6 /* GameThumbnailView.swift in Sources */,
+				641F6628082F8CCF735E83E6 /* GamePickerAction.swift in Sources */,
+				5AB1BEF75272F65052621910 /* GamePickerState.swift in Sources */,
+				E59CE3328AA6CA7066F501F3 /* GamePickerView.swift in Sources */,
+				44A8C6B2534A9CEDB2D36276 /* GamePickerViewModel.swift in Sources */,
+				A389E336BA77966E83941DC7 /* LaunchSettingsAction.swift in Sources */,
+				83EF0DAE09EED5F5F0AC0112 /* LaunchSettingsState.swift in Sources */,
+				FB01DBD17F4BB3AF63890F0F /* LaunchSettingsView.swift in Sources */,
+				0D390BF581AE6C33E8874817 /* LaunchSettingsViewModel.swift in Sources */,
+				A909EA25A5FE50EFEC4F1549 /* LauncherAction.swift in Sources */,
+				CCA06A3F58AFEE9B4AC80D07 /* LauncherState.swift in Sources */,
+				42678D21F4E416C10043CCFE /* LauncherView.swift in Sources */,
+				7F5FCBBF7005AB73717AB806 /* LauncherViewModel.swift in Sources */,
+				7D754960B2735003824D15DF /* LibraryAction.swift in Sources */,
+				A2A31EC6D81743BBAA54312D /* LibraryFilter.swift in Sources */,
+				CFD3B21AFC3DEDB95B89CA86 /* LibraryGridView.swift in Sources */,
+				570B5895F38D96F129EA0038 /* LibrarySidebarView.swift in Sources */,
+				3874821FA28152A944A2014B /* LibraryState.swift in Sources */,
+				B9FCFCE7DD3C4FA4D6FE770B /* LibraryView.swift in Sources */,
+				610236D219CE6A569CC697EA /* LibraryViewModel.swift in Sources */,
+				363FD1D921FA9FE59572979A /* RecentGamesAction.swift in Sources */,
+				51A47D0CD2ABA5192F5EFD9E /* RecentGamesState.swift in Sources */,
+				0920D0FB08AEE6C51609AEFE /* RecentGamesView.swift in Sources */,
+				4FF03A2A96F0C2EF45185F06 /* RecentGamesViewModel.swift in Sources */,
+				948A66A684652CBF3F7A05F7 /* ApplicationPicker.swift in Sources */,
+				3D181DD8BE14F2AFFD3BA7D0 /* FileRevealer.swift in Sources */,
+				39E51A4B882B57E47CE53050 /* FolderPicker.swift in Sources */,
+				B076DE46C8B115BD4EEC7D35 /* ThumbnailPicker.swift in Sources */,
+				3FC64A61BB0E4BD67C194D2A /* NWJSLauncher.swift in Sources */,
+				78AB4C14A8D715D9961C7D36 /* NWJSPackageBuilder.swift in Sources */,
+				3EC9CE1B76A4B3F60E101BA6 /* NWJSRuntimeLocator.swift in Sources */,
+				6FADA0D2EDF2D62318CABD05 /* EmptyStateView.swift in Sources */,
+				9F313670DF1CDCA3DE230CD7 /* ErrorBannerView.swift in Sources */,
+				5F62A25A29F3049F2F30A262 /* PrimaryButton.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		67CD8A21D84503775F136A59 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9DC2DA44529A60741281CB36 /* GameDetectorTests.swift in Sources */,
+				84B0BF8AD53B44DBF902CF5D /* GameLibraryStoreTests.swift in Sources */,
+				4B48649054670AA1F22D9282 /* LibraryViewModelTests.swift in Sources */,
+				FEEB907D5214F9F9BFBC98B2 /* NWJSLauncherTests.swift in Sources */,
+				002F86341F4AEE29DA2DF76E /* ThumbnailStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D69F40382545257A6C1BB6CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = RPGMakerLauncher;
+			target = 16697D3C026BAA33D89C08BA /* RPGMakerLauncher */;
+			targetProxy = 3762670B29AA54A9D798B683 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A5AF8E4E5A49F960799C302 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		56FA260B5632DF27588E5E0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RPGMakerLauncherTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPGMakerLauncher.app/Contents/MacOS/RPGMakerLauncher";
+			};
+			name = Release;
+		};
+		5BB588A0041D2A143E9E964A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6AEE2043E937B8C03F6839E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RPG Maker MV/MZ Launcher";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RPGMakerLauncher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8621FC04337DB6A25F546715 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "RPG Maker MV/MZ Launcher";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RPGMakerLauncher;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A2E2B8B092DC2E03D032853F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.RPGMakerLauncherTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RPGMakerLauncher.app/Contents/MacOS/RPGMakerLauncher";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16C6E4BFD931FFB3133848E5 /* Build configuration list for PBXProject "RPGMakerLauncher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A5AF8E4E5A49F960799C302 /* Debug */,
+				5BB588A0041D2A143E9E964A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FAAED64313A27E74A86852C /* Build configuration list for PBXNativeTarget "RPGMakerLauncher" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8621FC04337DB6A25F546715 /* Release */,
+				6AEE2043E937B8C03F6839E2 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D12E8F37651E673CF52EC684 /* Build configuration list for PBXNativeTarget "RPGMakerLauncherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56FA260B5632DF27588E5E0E /* Release */,
+				A2E2B8B092DC2E03D032853F /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9BE65642221BAE43AEAB7733 /* Project object */;
+}
